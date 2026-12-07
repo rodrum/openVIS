@@ -2,7 +2,7 @@
 Open source implementation of the Volcanic Information System methodology
 
 ![Workflow of the VIS methodology](./figures/vis_diagram.png)
-_Workflow of the VIS methodology. Figure from [De Negri et al. (2026, in review)]()._
+_Workflow of the VIS methodology. Figure from [De Negri et al. (2026)](https://doi.org/10.1016/j.cageo.2026.106323)._
 
 ## Goal
 
@@ -36,7 +36,7 @@ Groups of detections are a bulletin file.
 
 In the examples of this repository, 
 as well as the paper that accompanies it 
-([De Negri et al., 2026 (in review)]()),
+([De Negri et al., 2026](https://doi.org/10.1016/j.cageo.2026.106323)),
 we use open-access (OA) infrasound bulletins 
 which are the re-processing products of PMCC bulletins
 from the IMS network
@@ -109,7 +109,7 @@ Please _at least_ this repository as:
 
 We _strongly_ suggest to cite the paper linked with this repository as well,
 where the methodology is explained, tested, and discussed:
-- [De Negri et al. (2026, in review)]()
+- [De Negri et al. (2026)](https://doi.org/10.1016/j.cageo.2026.106323)
 
 Additionally, please note that the bulk of this methodology has been documented in:
 - [Marchetti et al. (2019)](https://doi.org/10.1038/s41598-019-54468-5): IP long-range (>500 km) development and test on Etna volcano, Italy.
@@ -120,6 +120,7 @@ Other important parts are as well in:
 - [Le Pichon et al., (2012)](https://doi.org/10.1029/2011JD016670): the attenuation coefficient formula ("LP12"), implemented in this code.
 - [Le Pichon et al., (2025)](https://doi.org/10.1029/2025JD044937): the updated attenuation coefficient formula ()"LP25"), implemented in this code.
 - [Ripepe et al. (2018)](https://doi.org/10.1029/2018JB015561): first use of IP idea and tests with local data from Etna, Italy.
+- [Hupe et al. (2022)](https://doi.org/10.5194/essd-14-4201-2022): open-access datasets used for the examples and development of this project.
 - [De Negri and Matoza (2023)](https://doi.org/10.1029/2022JB025735): release or ARCADE methodology and test with 2011 Cordón Caulle and 2015 Calbuco eruptions, Chile.
 - [De Negri et al. (2025)](https://doi.org/10.1093/gji/ggaf027): ARCADE methodology applied to multi-year datasets to test temporal resolution on volcanoes from the Vanuatu Archipelago.
 
@@ -291,7 +292,7 @@ if they are farther than `MaxDist` (in km) to each monitored location.
 This section defines all the paths to the folders that have 
 the input data, and the output results.
 - `VeffRatios` defines the path to where the "veff-ratio" 
-(effective sound speed ration at stratosphere (~50 km) and ground; see [De Negri et al., 2026]()) files will be located.
+(effective sound speed ration at stratosphere (~50 km) and ground; see [De Negri et al., 2026](https://doi.org/10.1016/j.cageo.2026.106323)) files will be located.
 Each file should have the naming convention formats as the following examples:
 	-	`veff50_I41PY_2011-2015_VIS.mat` for a set of values for station I41PY (IS41) from 2011 to 2015, if put together in a Matlab binary (`.mat`).
 	-	`veff50_I51GB_2021_VIS.mat` for a set of values for station I51GB (IS51) for 2021 as a Matlab binary (`.mat`).
@@ -317,8 +318,8 @@ Each file should have the naming convention formats as the following examples:
 The identification of bulletin file types is dependent on the naming convention
 defined in the `load_bulletins` function in `src/db_vis.py`. The corresponding implementation details for each type of data are referenced in the function `load_file`.
 The naming format for each file depends on the data type it will be used, which currently are decribed below: 
-	- For the open-access PMCC binaries, each file should be on the form `IS09_2015_hf_1-3Hz_5min.nc` for station IS09 (I09BR), year 2015. These files directly come from the OA multiyear repository by [Hupe et al., 2022]().
-	- For PMCC like the one used for [Gheri et al. (2025)](), the data should be named as `XYZ_YYYYMMDD_YYYYMMDD.mat` or `ISXY_YYYYMMDD_YYYYMMDD.mat` (`YYYY` is the year, `MM` is the month, and `DD` is the day; both dates are normally different, of course). These binaries come from PMCC-like processing Matlab scripts implemented at UNIFI, Italy.
+	- For the open-access PMCC binaries, each file should be on the form `IS09_2015_hf_1-3Hz_5min.nc` for station IS09 (I09BR), year 2015. These files directly come from the OA multiyear repository by [Hupe et al., 2022](https://doi.org/10.5194/essd-14-4201-2022).
+	- For PMCC like the one used for [Gheri et al. (2025)](https://doi.org/10.1016/j.jvolgeores.2025.108320), the data should be named as `XYZ_YYYYMMDD_YYYYMMDD.mat` or `ISXY_YYYYMMDD_YYYYMMDD.mat` (`YYYY` is the year, `MM` is the month, and `DD` is the day; both dates are normally different, of course). These binaries come from PMCC-like processing Matlab scripts implemented at UNIFI, Italy.
 	- For 26-band PMCC bulletins the data should be named as `bull57_*.mat`,
 	that is,
 	it starts with `bull57_` and has an extension `.mat` (Matlab binary).
